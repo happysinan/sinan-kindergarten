@@ -174,6 +174,10 @@ section { padding: 120px 0; position: relative; }
 }
 .nav-drop a:hover { background: var(--bg-soft); color: var(--accent-3); }
 
+/* 교직원 전용 공간 아이콘 */
+.nav-item > a:has(.staff-ico),
+.m-group > a.m-single:has(.staff-ico) { display: flex; align-items: center; gap: 7px; }
+.staff-ico { height: 20px; width: 20px; border-radius: 22%; flex-shrink: 0; }
 .nav-hamburger { display: none; padding: 8px; color: var(--ink); }
 @media (max-width: 1080px) { .nav-item > a { padding: 26px 11px; font-size: 14px; } }
 @media (max-width: 960px) {
@@ -1263,6 +1267,9 @@ footer .song-btn.playing { border-color: var(--accent-3); color: var(--accent-3)
       <div class="nav-item">
         <a href="#admission">입소 안내</a>
       </div>
+      <div class="nav-item">
+        <a href="https://script.google.com/macros/s/AKfycbywR1qsU0C9-7lBqgxJ6J_oMfg81RvuoPZrUa8Bcg87cknQl5RpQdTuXIfNuWS8EzhT/exec" target="_blank" rel="noopener noreferrer" title="로그인이 필요해요"><img src="images/신안ON_아이콘_512.png" alt="신안 ON" class="staff-ico">교직원 전용 공간</a>
+      </div>
     </div>
 
     <button class="nav-hamburger" onclick="toggleMenu()" aria-label="메뉴 열기">
@@ -1308,6 +1315,9 @@ footer .song-btn.playing { border-color: var(--accent-3); color: var(--accent-3)
   </div>
   <div class="m-group">
     <a href="#admission" class="m-single" onclick="closeMenu()">입소 안내</a>
+  </div>
+  <div class="m-group">
+    <a href="https://script.google.com/macros/s/AKfycbywR1qsU0C9-7lBqgxJ6J_oMfg81RvuoPZrUa8Bcg87cknQl5RpQdTuXIfNuWS8EzhT/exec" class="m-single" target="_blank" rel="noopener noreferrer" title="로그인이 필요해요" onclick="closeMenu()"><img src="images/신안ON_아이콘_512.png" alt="신안 ON" class="staff-ico">교직원 전용 공간</a>
   </div>
   <a href="https://open.kakao.com/o/gFqwX43g" target="_blank" rel="noopener" class="m-cta" onclick="closeMenu()">입소 상담하기</a>
 </div>
