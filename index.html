@@ -1057,6 +1057,17 @@ footer { padding: 64px 0 40px; border-top: 1px solid var(--line); margin-top: 80
 .foot-org-link { color: inherit; }
 .foot-org-link:hover { color: var(--accent-3); }
 
+/* 신안 ON 교직원 전용 공간 바로가기 (2026-12-17) */
+.foot-grid a.son-link { display: inline-flex; align-items: center; gap: 12px; margin-top: 22px; padding: 12px 20px 12px 14px; border-radius: 18px; background: linear-gradient(135deg, #1d4a3e, #2f8f6f); color: #fff; line-height: 1.2; text-decoration: none; box-shadow: 0 6px 16px rgba(29,74,62,.28); transition: transform .2s, box-shadow .2s; }
+.foot-grid a.son-link:hover { color: #fff; transform: translateY(-2px); box-shadow: 0 10px 22px rgba(29,74,62,.36); }
+.son-pw { width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,.2); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.son-pw svg { width: 20px; height: 20px; stroke: #f2b84b; fill: none; stroke-width: 2.4; stroke-linecap: round; }
+.son-txt { display: flex; flex-direction: column; gap: 3px; }
+.son-logo { font-family: 'Gowun Batang', serif; font-weight: 700; display: flex; align-items: baseline; gap: 5px; }
+.son-logo .ko { font-size: 18px; color: #fff; }
+.son-logo .on { font-size: 25px; color: #f2b84b; letter-spacing: 1px; text-shadow: 0 1px 3px rgba(0,0,0,.25); }
+.son-cap { font-size: 12.5px; color: #fff3c4; font-weight: 500; }
+
 /* ============ 유관기관 ============ */
 .orgs { background: var(--bg-soft); padding: 52px 0; }
 .orgs-title { font-size: 15px; font-weight: 600; color: var(--ink-soft); margin-bottom: 20px; }
@@ -2256,6 +2267,13 @@ footer .song-btn.playing { border-color: var(--accent-3); color: var(--accent-3)
           <span class="song-label">BGM 듣기</span>
         </button>
         <audio id="songAudio" src="audio/원가.mp3" preload="auto" loop></audio>
+        <a href="https://sinan-on.vercel.app/" target="_blank" rel="noopener noreferrer" class="son-link" title="교직원 로그인이 필요해요" aria-label="신안 ON 교직원 전용 공간 바로가기">
+          <span class="son-pw"><svg viewBox="0 0 24 24"><path d="M12 3v9"/><path d="M6.5 6.8a8 8 0 1 0 11 0"/></svg></span>
+          <span class="son-txt">
+            <span class="son-logo" translate="no"><span class="ko">신안</span><span class="on">ON</span></span>
+            <span class="son-cap">교직원 전용 공간 바로가기 →</span>
+          </span>
+        </a>
       </div>
       <div>
         <h4>연락처</h4>
